@@ -1,0 +1,1 @@
+export const BaseUrl = "https://contactmanager-be-7yqt.onrender.com"
